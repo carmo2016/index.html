@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Ativação da Skill</title>
+    <style>
+        body { font-family: sans-serif; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; background-color: #f4f4f9; }
+        .container { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 8px 15px rgba(0,0,0,0.1); text-align: center; }
+        button { background-color: #007bff; color: white; border: none; padding: 15px 30px; border-radius: 8px; cursor: pointer; font-size: 18px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Vincular sua Skill</h1>
+        <p>Clique abaixo para iniciar a ativação.</p>
+        <button onclick="window.location.href='https://dev-q3qxvxx0ekqxw7th.us.auth0.com'">CONCLUIR ATIVAÇÃO</button>
+    </div>
+</body>
+</html>
